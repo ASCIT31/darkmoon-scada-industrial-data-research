@@ -1,0 +1,13 @@
+{
+  "as_of": "2026-12-08",
+  "specialist": "scada-industrial-data",
+  "qualification_dimensions": {
+    "campaign_state": "aborted",
+    "environment": "lab",
+    "functional_qualification": "not-established",
+    "evidence_level": "system-reported"
+  },
+  "system_reported_findings": "18",
+  "note": "interrupted; observations only",
+  "disclaimer": "Four dimensions are independent: a completed campaign on a mock, or an aborted campaign with valid partial observations, is NOT a full qualification. System-reported, not independently verified; counts are per-campaign, not aggregated, not transferred between agents. Full registry: E2E-CAMPAIGNS-PUBLIC.csv (public, redacted)"
+}
